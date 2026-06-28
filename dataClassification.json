@@ -1,0 +1,26 @@
+[
+    {
+        "class" : "silicate",
+        "material" : ["baryl","quartz"]
+    },
+    {
+        "class" : "oxide",
+        "material" : ["hematite","copper"]
+    },
+    {
+        "class" : "sulfide",
+        "material" : ["pyrite","wulfenite","pyromorphite"]
+    },
+    {
+        "class" : "carbonate",
+        "material" : ["azurite","calcite","carussite","malachite","smithsonite"]
+    },
+    {
+        "class" : "halide",
+        "material" : ["fluorite"]
+    },
+    {
+        "class" : "sulfate",
+        "material" : ["baryte", "gypsum"]
+    }
+]
